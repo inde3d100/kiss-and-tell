@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>kiss-and-tell</title>
+    <meta
+      name="description"
+      content="A scroll-driven pixel hero for kiss-and-tell."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="hero-page">
+      <section class="scroll-stage" aria-label="kiss-and-tell hero">
+        <div class="hero-pin">
+          <div class="hero-media">
+            <video
+              class="hero-video"
+              id="hero-video"
+              muted
+              playsinline
+              preload="auto"
+              poster="./assets/poster.jpg"
+              aria-hidden="true"
+            >
+              <source src="./assets/kiss-and-tell.mp4" type="video/mp4" />
+            </video>
+            <div class="hero-vignette" aria-hidden="true"></div>
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="hero-noise" aria-hidden="true"></div>
+            <div class="hero-blackout" id="hero-blackout" aria-hidden="true"></div>
+          </div>
+
+          <div class="hero-overlay">
+            <div class="hero-kicker" id="hero-kicker">demo sequence 01</div>
+
+            <article
+              class="story-panel story-panel-left"
+              data-start="0.08"
+              data-end="0.22"
+            >
+              <span class="panel-index">01</span>
+              <p>
+                Two small figures cut through the field like they already know
+                how this ends.
+              </p>
+            </article>
+
+            <article
+              class="story-panel story-panel-right"
+              data-start="0.24"
+              data-end="0.39"
+            >
+              <span class="panel-index">02</span>
+              <p>
+                The moon holds the whole scene in pale silence while the grass
+                keeps moving anyway.
+              </p>
+            </article>
+
+            <article
+              class="story-panel story-panel-left"
+              data-start="0.41"
+              data-end="0.57"
+            >
+              <span class="panel-index">03</span>
+              <p>
+                Every step shaves off the distance until the horizon turns into
+                a private glitch.
+              </p>
+            </article>
+
+            <article
+              class="story-panel story-panel-right"
+              data-start="0.59"
+              data-end="0.76"
+            >
+              <span class="panel-index">04</span>
+              <p>
+                Bodies meet, details break apart, and all that survives is the
+                pulse inside the pixels.
+              </p>
+            </article>
+
+            <div
+              class="final-title"
+              id="final-title"
+              data-start="0.82"
+              data-end="1.0"
+            >
+              <span class="final-title-label">kiss-and-tell</span>
+            </div>
+
+            <div class="scroll-indicator" aria-hidden="true">
+              <span>scroll to unfold</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <noscript>
+      <div class="no-script-message">
+        This demo hero uses scroll-linked motion. Enable JavaScript to see the
+        sequence.
+      </div>
+    </noscript>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
